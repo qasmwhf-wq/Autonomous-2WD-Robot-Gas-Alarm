@@ -1,10 +1,8 @@
-
-
-\# Autonomous 2WD Robot Car with Gas Alarm
+# Autonomous 2WD Robot Car with Gas Alarm
 
 
 
-\## Microprocessor and Interfacing Lab
+## Microprocessor and Interfacing Lab
 
 
 
@@ -14,7 +12,7 @@ avoidance, gas detection, motor control, and an audible alarm.
 
 
 
-\## TinkerCAD Simulation
+## TinkerCAD Simulation
 
 
 
@@ -22,93 +20,66 @@ https://www.tinkercad.com/things/5CNDJyNT4iC-autonomous-2wd-robot-gas-alarm/edit
 
 
 
-\## Project Files
+## Project Files
 
 
 
-\- \[Arduino Source Code](Code/RobotLab\_Final\_675\_Unified\_Status/RobotLab\_Final\_675\_Unified\_Status.ino)
-
-\- \[Circuit Schematic PDF](Circuit\_Design/Magnificent%20Amberis.pdf)
-
-\- \[Circuit Overview](Circuit\_Design/Circuit\_Overview.png)
-
-\- \[Sensor Calibration](Calibration/)
-
-\- \[Functional Test Results](Test\_Results/)
+* [Arduino Source Code](Code/RobotLab_Final_675_Unified_Status/RobotLab_Final_675_Unified_Status.ino)
+* [Circuit Schematic PDF](Circuit_Design/Magnificent%20Amberis.pdf)
+* [Circuit Overview](Circuit_Design/Circuit_Overview.png)
+* [Sensor Calibration](Calibration/)
+* [Functional Test Results](Test_Results/)
 
 
 
-\## System Specifications
+## System Specifications
 
 
 
-| Parameter | Value |
-
-|---|---|
-
-| Microcontroller | Arduino UNO R3 |
-
-| Motor Driver | L293D |
-
-| Distance Sensors | 3 x HC-SR04 |
-
-| Safe Distance | 45 cm |
-
-| Gas Threshold | 675 ADC |
-
-| Gas Sampling Interval | 20 ms |
-
-| Buzzer Frequency | 850 Hz |
-
-| 90-Degree Turn Duration | 346 ms |
-
-| 180-Degree Turn Duration | 692 ms |
-
-| Motor Supply | 9V Battery |
+|Parameter|Value|
+|-|-|
+|Microcontroller|Arduino UNO R3|
+|Motor Driver|L293D|
+|Distance Sensors|3 x HC-SR04|
+|Safe Distance|45 cm|
+|Gas Threshold|675 ADC|
+|Gas Sampling Interval|20 ms|
+|Buzzer Frequency|850 Hz|
+|90-Degree Turn Duration|346 ms|
+|180-Degree Turn Duration|692 ms|
+|Motor Supply|9V Battery|
 
 
 
-\## Navigation Algorithm
+## Navigation Algorithm
 
 
 
-1\. Monitor the gas sensor with highest priority.
-
-2\. Stop the motors and activate the buzzer during a gas alarm.
-
-3\. Move forward when the front path is clear.
-
-4\. Check the right sensor when the front path is blocked.
-
-5\. Check the left sensor only if the right path is blocked.
-
-6\. Perform a 180-degree rotation when all paths are blocked.
-
-7\. Resume navigation after the gas level returns to normal.
+1. Monitor the gas sensor with highest priority.
+2. Stop the motors and activate the buzzer during a gas alarm.
+3. Move forward when the front path is clear.
+4. Check the right sensor when the front path is blocked.
+5. Check the left sensor only if the right path is blocked.
+6. Perform a 180-degree rotation when all paths are blocked.
+7. Resume navigation after the gas level returns to normal.
 
 
 
-\## Software Architecture
+## Software Architecture
 
 
 
-1\. Pin Definitions and Constants
-
-2\. Motor Control
-
-3\. Ultrasonic Sensors
-
-4\. Non-Blocking Turns
-
-5\. Obstacle Avoidance
-
-6\. Gas Alarm
-
-7\. Main Program
+1. Pin Definitions and Constants
+2. Motor Control
+3. Ultrasonic Sensors
+4. Non-Blocking Turns
+5. Obstacle Avoidance
+6. Gas Alarm
+7. Main Program
 
 
 
-\## Testing and Calibration
+## Testing and Calibration
 
 
 
@@ -118,7 +89,7 @@ and eighteen functional test scenario screenshots.
 
 
 
-\## Code Documentation
+## Code Documentation
 
 
 
@@ -128,11 +99,15 @@ with inline comments for important instructions.
 
 
 
-\## Project Environment
+## Project Environment
 
 
 
 Arduino UNO R3 and Autodesk TinkerCAD Circuits.
 
+\## Final Project Report
 
+
+
+\[View the Final Project Report (PDF)](Documentation/RobotLab\_Final\_Project\_Report.pdf)
 
