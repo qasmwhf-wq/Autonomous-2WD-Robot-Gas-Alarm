@@ -105,19 +105,19 @@ with inline comments for important instructions.
 
 Arduino UNO R3 and Autodesk TinkerCAD Circuits.
 
-## \## Project User Guide
+## ## Project User Guide
 
 ## 
 
-## \- \[Interactive User Guide](USER\_GUIDE.md)
+## - [Interactive User Guide](USER_GUIDE.md)
 
-## \- \[Download User Guide (PDF)](https://raw.githubusercontent.com/qasmwhf-wq/Autonomous-2WD-Robot-Gas-Alarm/main/Documentation/RobotLab\_User\_Guide.pdf)
-
-## 
-
-## \## Final Project Report
+## - [Download User Guide (PDF)](https://raw.githubusercontent.com/qasmwhf-wq/Autonomous-2WD-Robot-Gas-Alarm/main/Documentation/RobotLab_User_Guide.pdf)
 
 ## 
 
-## \- \[Download Final Project Report (PDF)](https://raw.githubusercontent.com/qasmwhf-wq/Autonomous-2WD-Robot-Gas-Alarm/main/Documentation/RobotLab\_Final\_Project\_Report.pdf)
+## ## Final Project Report
+
+## 
+
+## - [Download Final Project Report (PDF)](https://raw.githubusercontent.com/qasmwhf-wq/Autonomous-2WD-Robot-Gas-Alarm/main/Documentation/RobotLab_Final_Project_Report.pdf)
 
