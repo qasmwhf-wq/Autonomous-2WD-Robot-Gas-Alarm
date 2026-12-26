@@ -105,9 +105,7 @@ with inline comments for important instructions.
 
 Arduino UNO R3 and Autodesk TinkerCAD Circuits.
 
-\## Final Project Report
+## Final Project Report
 
-
-
-\[View the Final Project Report (PDF)](Documentation/RobotLab\_Final\_Project\_Report.pdf)
-
+[View the Final Project Report (PDF)](Documentation/RobotLab_Final_Project_Report.pdf)
+https://github.com/qasmwhf-wq/Autonomous-2WD-Robot-Gas-Alarm/blob/main/Documentation/RobotLab_Final_Project_Report.pdf?utm_source=chatgpt.com
