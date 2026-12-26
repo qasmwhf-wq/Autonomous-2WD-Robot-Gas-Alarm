@@ -12,11 +12,10 @@ avoidance, gas detection, motor control, and an audible alarm.
 
 
 
+
 ## TinkerCAD Simulation
 
-
-
-https://www.tinkercad.com/things/5CNDJyNT4iC-autonomous-2wd-robot-gas-alarm/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall
+[Open TinkerCAD Simulation](https://www.tinkercad.com/things/5CNDJyNT4iC-autonomous-2wd-robot-gas-alarm/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall&sharecode=PrxrH2tJcaxTPc5DD1Cs9-Zw9RusO1MPKJpRlcxf2XI)
 
 
 
@@ -99,25 +98,17 @@ with inline comments for important instructions.
 
 
 
-# Project User Guide
-
-
-
-\- \[Interactive GitHub User Guide](USER\_GUIDE.md)
-
-\- \[Instructor User Guide (PDF)](Documentation/RobotLab\_User\_Guide.pdf)
-
-
-
 ## Project Environment
 
 
 
 Arduino UNO R3 and Autodesk TinkerCAD Circuits.
 
-\## Final Project Report
+## Project User Guide
 
+- [Interactive GitHub User Guide](USER_GUIDE.md)
+- [Instructor User Guide (PDF)](Documentation/RobotLab_User_Guide.pdf)
 
+## Final Project Report
 
-\[View the Final Project Report (PDF)](Documentation/RobotLab\_Final\_Project\_Report.pdf)
-
+[View the Final Project Report (PDF)](Documentation/RobotLab_Final_Project_Report.pdf)
