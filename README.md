@@ -121,3 +121,4 @@ Arduino UNO R3 and Autodesk TinkerCAD Circuits.
 
 ## - [Download Final Project Report (PDF)](https://raw.githubusercontent.com/qasmwhf-wq/Autonomous-2WD-Robot-Gas-Alarm/main/Documentation/RobotLab_Final_Project_Report.pdf)
 
+ ## Robot Algorithm Flowchart The following flowchart illustrates the obstacle avoidance algorithm, gas alarm priority, and motor control logic. ![Robot Flowchart](Documentation/Robot_Flowchart.png)
